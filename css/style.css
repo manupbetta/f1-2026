@@ -1,0 +1,181 @@
+/* importando uma fonte externa */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+:root {
+    --vermelho-f1: #e10600;
+    --preto-carbono: #15151e;
+    --cinza-escuro: #1f1f27;
+    --cinza-claro: #f4f4f5;
+    --branco: #ffffff;
+    --texto-escuro: #101014;
+}
+
+/* Rset básico para o site se comportar igual em qualquer navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cinza-claro);
+    color: var(--texto-escuro);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--preto-carbono);
+    border-bottom: 4px solid var(--vermelho-f1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--vermelho-f1);
+}
+
+/* Container que centraliza o conteúdo de todas as páginas */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+main h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--vermelho-f1);
+    padding-left: 15px;
+}
+
+/* Estilo para o bloco de texto da Home */
+.visao-geral-box {
+    background-color: var(--branco);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 40px 12px rgba(0, 0, 0, 0.05);
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* Container que segura as colunas */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* O cartão individual */
+.card {
+    background-color: var(--branco);
+    border-radius: 8px;
+    border-top: 4px solid var(--cinza-escuro);
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2 ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-top-color: var(--vermelho-f1); /* Destaca o vermelho ao passar o mouse */
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: var(--preto-carbono);
+}
+
+.card p{
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.card .destaque-numero {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--vermelho-f1);
+    float: right;
+}
+
+/* Cartão de corrida */
+.card-corrida {
+    background-color: var(--branco);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Badge indicativa de Status */
+.badge-status {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* Cores dependendo da corrida */
+.status-finalizada {
+    background-color: #e6f4ea;
+    color: #137333;
+}
+
+.status-agendada {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+}
+
+.status-cancelada {
+    background-color: #fce8e6;
+    color: #c5221f;
+    opacity: 0.6; /* Deixa o bloco levemente apagado */
+}
+
+/* Área do pódio dentro do card */
+.podio-box {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px dashed #ddd;
+    font-size: 0.9rem;
+}
+
+.podio-box ol {
+    padding-left: 15px;
+    margin-top: 5px;
+    font-weight: 600;
+}
