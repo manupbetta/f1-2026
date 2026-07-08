@@ -101,6 +101,12 @@ function renderizarPilotos(pilotos){
 
 function renderizarCalendario(corridas){
     const container = document.getElementById("calendario-container");
+    container.style.display = "grid";
+    container.style.gridTemplateColumns = "repeat(auto-fit, minmax(300px, 1fr))";
+    container.style.gridAutoRows = "1fr";
+    container.style.gap = "20px";
+    container.style.padding = "20px";
+    
     container.innerHTML = "";
     corridas.forEach(corrida => {
         let classeStatus = corrida.status === "Finalizada" ? "status-finalizada" :

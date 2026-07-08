@@ -1,23 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <title>Detalhes da Corrida</title>
-    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/detalhes.css">
 </head>
 <body>
-    <main style="padding: 20px; max-width: 800px; margin: 0 auto;">
-        <a href="calendario.html">← Voltar</a>
-        <h1 id="nome-gp">Carregando...</h1>
+    <main class="main-detalhes">
+        <a href="calendario.html" class="bnt-voltar">← Voltar ao Calendário</a>
+         
+        <h1 id="nome-gp">Carregando GP...</h1>
         <h3 id="nome-circuito"></h3>
         <p id="data-gp"></p>
         
-        <h2>🏆 Pódio</h2>
-        <ol id="lista-podio"></ol>
+        <div class="layout-corrida">
+            <section class="card-circuito">
+                <h2>"Mapa da Pista</h2>
+                <img id="imagem-circuito" src="" alt="Traçado do circuito">
+            </section>
 
-        <h2>❌ DNFs</h2>
-        <ul id="lista-dnfs"></ul>
+            <section class="card-resultados">
+                <div class="coluna-lista">
+                    <h2>🏆 Pódio</h2>
+                    <ol id="lista-podio"></ol>
+                </div>
+
+                <div class="coluna-lista">
+                    <h2>❌ Não Completaram (DNFs)</h2>
+                    <ul id="lista-dnfs"></ul>
+                </div>
+            </section>
+
+        </div>
     </main>
+
     <script src="js/detalhes.js"></script>
 </body>
 </html>

@@ -1,0 +1,113 @@
+body {
+    background-color: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.main-detalhes {
+    padding: 30px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Estilizar o botão de voltar */
+.bnt-voltar {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    color: #1f1f1f;
+    text-decoration: nome;
+    font-weight: bold;
+    border: 2px solid #1f1f1f;
+    border-radius: 20px;
+    transition: all 0.2s ease;
+}
+
+.bnt-voltar:hover {
+    background-color: #e10600;
+    color: #ffffff;
+    border-color: #e10600;
+}
+
+#nome-gp {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 2.8rem;
+    color: #e10600;
+    margin: 0 0 5px 0;
+    letter-spacing: -1px;
+}
+
+#nome-circuito {
+    color: #555;
+    font-size: 1.3rem;
+    margin: 0 0 20px 0;
+    font-weight: 500;
+}
+
+/* Container do Layout Principal: Pista na esquerda, informações na direito */
+.layout-corrida {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card-circuito {
+    flex: 1;
+    min-width: 320px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+#imagem-circuito {
+    max-width: 100%;
+    height: auto;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+.card-resultados {
+    flex: 1;
+    min-width: 321px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.coluna-lista {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.coluna-lista h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 8px;
+}
+
+.coluna-lista ol, .coluna-lista ul {
+    padding-left: 0;
+    list-style: nome;
+}
+
+.coluna-lista li {
+    background: #f8f9fa;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border-left: 4px solid #ccc;
+    font-weight: 500;
+}
+
+/* Destacar o vencedor da corrida */
+#lista-podio li:first-child {
+    border-left-color: #ffd700;
+    background: #fffdf0;
+}
