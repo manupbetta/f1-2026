@@ -29,14 +29,16 @@ function exibirDetalhesCorrida(corrida){
     document.getElementById("nome-gp").innerText = `GP da ${corrida.grandePremio}`;
     document.getElementById("nome-circuito").innerText = corrida.circuito;
     document.getElementById("data-gp").innerText = `Data da Prova: ${corrida.data}`;
+    document.getElementById("imagem-circuito").src = `img/circuitos/${corrida.etapa}.png`;
 
     // Pegando as listas do HTML
     const listaPodio = document.getElementById("lista-podio");
     const listaDnfs = document.getElementById("lista-dnfs");
 
+
     // Limpar conteúdos anteriores
     listaPodio.innerHTML = "";
-    listaPodio.innerHTML = "";
+    listaDnfs.innerHTML = "";
 
     // Renderizar pódio
     if(corrida.podio && corrida.podio.length > 0) {
